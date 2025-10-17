@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إدارة الوظائف</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@400;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body class="dashboard-body">
+
+    <div class="dashboard-layout">
+        <aside class="sidebar">
+            <div class="logo" style="font-size: 28px; text-align: center; margin-bottom: 20px;"><span class="logo-icon">M</span>agic</div>
+            <nav class="sidebar-nav">
+                <a href="dashboard-gym.html"><i class="fas fa-home"></i> الرئيسية</a>
+                <a href="trainer-search.html"><i class="fas fa-search"></i> بحث عن مدربين</a> 
+                <a href="job-management.html" class="active"><i class="fas fa-clipboard-list"></i> إدارة الوظائف</a> 
+                <a href="#"><i class="fas fa-cogs"></i> إعدادات الصالة</a>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="index.html"><i class="fas fa-sign-out-alt"></i> تسجيل الخروج</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="main-header" data-aos="fade-down">
+                <h1>إدارة الوظائف المنشورة</h1>
+                <button class="btn btn-primary"><i class="fas fa-plus-circle"></i> نشر وظيفة جديدة</button>
+            </header>
+            
+            <div class="card full-width" data-aos="fade-up" data-aos-delay="200">
+                <h2>قائمة الوظائف</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>عنوان الوظيفة</th>
+                            <th>عدد المتقدمين</th>
+                            <th>الحالة</th>
+                            <th>تاريخ النشر</th>
+                            <th>الإجراءات</th>
+                        </tr>
+                    </thead>
+                    <tbody data-aos="fade-up" data-aos-delay="400">
+                        <tr>
+                            <td>مدرب Crossfit احترافي</td>
+                            <td>12</td>
+                            <td><span class="tag active-job">نشط</span></td>
+                            <td>2025/10/01</td>
+                            <td>
+                                <a href="#" class="action-link text-primary">عرض المتقدمين</a> | 
+                                <a href="#" style="color: #e74c3c;">إغلاق</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>مدربة يوغا نسائية</td>
+                            <td>8</td>
+                            <td><span class="tag paused-job">مؤقت</span></td>
+                            <td>2025/09/20</td>
+                            <td>
+                                <a href="#" class="action-link text-primary">تعديل</a> | 
+                                <a href="#" style="color: #27ae60;">تفعيل</a>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script> AOS.init({ duration: 800, once: true }); </script>
+</body>
+</html>
